@@ -33,16 +33,16 @@
    1.560 <-- pico-sdk: 2.3.0
    2.512 --> edge pp
    2.562 <-- edge pp
-   4.519 <-- edge pp: timeout
+   4.519 <-- edge pp: rise 4.4 ms, fall 4.4 ms
    5.524 --> edge od
    5.575 <-- edge od
-   7.534 <-- edge od: timeout
+   7.534 <-- edge od: rise 270 ms, fall 4.4 ms
   10.548 --> edge pp
   10.599 <-- edge pp
-  12.557 <-- edge pp: timeout
+  12.557 <-- edge pp: rise 4.4 ms, fall 4.4 ms
   13.563 --> edge od
   13.613 <-- edge od
-  15.573 <-- edge od: timeout
+  15.573 <-- edge od: rise 270 ms, fall 4.4 ms
   18.587 --> edge xx
   18.638 <-- edge xx
   18.638 <-- error: usage edge pp|od
